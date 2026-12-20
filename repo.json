@@ -3,6 +3,6 @@
     "description": "YouTube plugin for Cloudstream",
     "manifestVersion": 1,
     "pluginLists": [
-        "https://raw.githubusercontent.com/ba1234deer10-glitch/cs-youtube./builds/plugins.json"
+        "https://raw.githubusercontent.com/ba1234deer10-glitch/cs-youtube/builds/plugins.json"
     ]
 }
